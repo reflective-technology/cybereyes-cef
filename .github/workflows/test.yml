@@ -22,6 +22,6 @@ jobs:
       - name: generate test coverage
         run: go test ./... -coverprofile=./cover.out -covermode=atomic -coverpkg=./...
       - name: check test coverage
-        uses: vladopajic/go-test-coverage@6890500b00a7e5862e54662c04ea9fa7c799ce1e
+        uses: vladopajic/go-test-coverage@ea9375dbb658d88563d407afcf2a02463c81edea
         with:
           config: ./.testcoverage.yml
